@@ -1,0 +1,19 @@
+{
+  "name": "atarim",
+  "displayName": "Atarim",
+  "version": "0.2.0",
+  "description": "Work Atarim feedback tasks from the repo that builds the site: find the repo's site, read a task and its thread, make the change, report back on the task, and note pushed commits on their tasks.",
+  "author": {
+    "name": "Atarim"
+  },
+  "homepage": "https://atarim.io",
+  "repository": "https://github.com/Atarim-Team/atarim-plugins",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": ["atarim", "feedback", "website", "agency", "tasks", "mcp"],
+  "category": "integrations",
+  "tags": ["atarim", "feedback", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "hooks": "./hooks/cursor.json"
+}

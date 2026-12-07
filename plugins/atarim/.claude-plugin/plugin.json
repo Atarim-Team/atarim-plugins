@@ -1,0 +1,29 @@
+{
+  "name": "atarim",
+  "displayName": "Atarim",
+  "version": "0.2.0",
+  "description": "Work Atarim feedback tasks from the repo that builds the site: find the repo's site, read a task and its thread, make the change, report back on the task, and note pushed commits on their tasks.",
+  "author": {
+    "name": "Atarim"
+  },
+  "homepage": "https://atarim.io",
+  "privacyPolicyUrl": "https://atarim.io/privacy-policy/",
+  "license": "MIT",
+  "keywords": [
+    "atarim",
+    "feedback",
+    "website",
+    "agency",
+    "tasks",
+    "mcp"
+  ],
+  "userConfig": {
+    "report_pushes": {
+      "type": "string",
+      "title": "Report pushed commits",
+      "description": "When Claude pushes commits that carry an Atarim-Task trailer, post them on their tasks as a team-only note, a public comment, or not at all: note, comment or off.",
+      "default": "note"
+    }
+  },
+  "repository": "https://github.com/Atarim-Team/atarim-plugins"
+}

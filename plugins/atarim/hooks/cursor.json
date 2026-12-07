@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "command -v node >/dev/null 2>&1 && node \"${CURSOR_PLUGIN_ROOT}/hooks/session-start.mjs\" --format cursor || true"
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "command -v node >/dev/null 2>&1 && node \"${CURSOR_PLUGIN_ROOT}/hooks/push-report.mjs\" --format cursor || true",
+        "matcher": "Shell"
+      }
+    ]
+  }
+}

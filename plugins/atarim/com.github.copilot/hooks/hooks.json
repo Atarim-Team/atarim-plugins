@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "bash": "root=\"${PLUGIN_ROOT:-${COPILOT_PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}}\"; command -v node >/dev/null 2>&1 && [ -n \"$root\" ] && node \"$root/hooks/session-start.mjs\" --format copilot || true",
+        "timeoutSec": 10
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "bash": "root=\"${PLUGIN_ROOT:-${COPILOT_PLUGIN_ROOT:-$CLAUDE_PLUGIN_ROOT}}\"; command -v node >/dev/null 2>&1 && [ -n \"$root\" ] && node \"$root/hooks/push-report.mjs\" --format copilot || true",
+        "matcher": "Bash|bash",
+        "timeoutSec": 15
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "atarim",
+  "version": "0.2.0",
+  "description": "Work Atarim feedback tasks from the repo that builds the site: find the repo's site, read a task and its thread, make the change, and report back on the task.",
+  "author": {
+    "name": "Atarim"
+  },
+  "homepage": "https://atarim.io",
+  "repository": "https://github.com/Atarim-Team/atarim-plugins",
+  "license": "MIT",
+  "keywords": ["atarim", "feedback", "website", "agency", "tasks", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "Atarim",
+        "shortDescription": "Work Atarim feedback tasks from the site's repo",
+        "longDescription": "List the open Atarim tasks for the site this repo builds, work on them, comment and set them to pending-review, and note pushed commits on their tasks.",
+        "developerName": "Atarim",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://atarim.io",
+        "privacyPolicyURL": "https://atarim.io/privacy-policy/",
+        "defaultPrompt": ["What Atarim feedback is open on this site?"],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

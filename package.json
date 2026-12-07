@@ -1,0 +1,21 @@
+{
+  "name": "@atarim/pi-atarim",
+  "version": "0.2.0",
+  "description": "Work Atarim feedback tasks from the repo that builds the site.",
+  "keywords": ["pi-package", "atarim"],
+  "license": "MIT",
+  "type": "module",
+  "repository": "https://github.com/Atarim-Team/atarim-plugins",
+  "files": ["plugins/atarim/pi", "plugins/atarim/hooks/*.mjs", "plugins/atarim/skills", "plugins/atarim/LICENSE"],
+  "pi": {
+    "extensions": ["./plugins/atarim/pi/extension.ts"],
+    "skills": ["./plugins/atarim/skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test plugins/atarim/tests/*.test.mjs",
+    "release": "node scripts/release.mjs"
+  }
+}

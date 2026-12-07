@@ -1,0 +1,16 @@
+{
+  "name": "atarim",
+  "owner": {
+    "name": "Atarim"
+  },
+  "metadata": {
+    "description": "Atarim plugins for coding agents"
+  },
+  "plugins": [
+    {
+      "name": "atarim",
+      "source": "./plugins/atarim",
+      "description": "Work Atarim feedback tasks from the repo that builds the site"
+    }
+  ]
+}

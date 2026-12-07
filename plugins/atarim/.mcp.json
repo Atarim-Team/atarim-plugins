@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atarim": {
+      "type": "http",
+      "url": "https://api.atarim.io/mcp"
+    }
+  }
+}
